@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Choose One</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#6fb1ff,#b7e0ff);
+font-family:sans-serif;
+}
+
+.container{
+text-align:center;
+}
+
+button{
+padding:18px 45px;
+margin:15px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.footer{
+position:absolute;
+bottom:20px;
+width:100%;
+text-align:center;
+color:white;
+font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 style="color:white;">Choose one</h2>
+
+<button onclick="playFah()">Option 1</button>
+<button onclick="playYaa()">Option 2</button>
+
+</div>
+
+<div class="footer">
+Instagram: @abhi_n4v_z0
+</div>
+
+<audio id="sound1" src="faaaah.mp3"></audio>
+<audio id="sound2" src="yaaaa.mp3"></audio>
+
+<script>
+
+function playFah(){
+var audio=document.getElementById("sound1");
+audio.play();
+
+setTimeout(function(){
+window.location.href="page1.html";
+},1200);
+}
+
+function playYaa(){
+var audio=document.getElementById("sound2");
+audio.play();
+
+setTimeout(function(){
+window.location.href="page2.html";
+},1200);
+}
+
+</script>
+
+</body>
+</html>
